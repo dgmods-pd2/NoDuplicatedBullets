@@ -1,0 +1,28 @@
+{
+  "blt_version": 2,
+  "name": "No Duplicated Bullets [DG Fork]",
+  "description": "Prevents to generate, as a client, damage normally done only by host. And other things.",
+  "author": "TdlQ\n    code maintenance by BangL",
+  "image": "tdlq.dds",
+  "color": "0.52 1 0",
+  "contact": "https://github.com/dgmods-pd2/NoDuplicatedBullets",
+  "version": "10.1",
+  "updates": [
+    {
+      "identifier": "NoDuplicatedBullets",
+      "host": {
+        "meta": "https://raw.githubusercontent.com/dgmods-pd2/NoDuplicatedBullets/main/updates/meta.json"
+      }
+    }
+  ],
+  "hooks": [
+    {
+      "hook_id": "lib/units/enemies/cop/huskcopdamage",
+      "script_path": "lua/huskcopdamage.lua"
+    },
+    {
+      "hook_id": "lib/units/weapons/sentrygunweapon",
+      "script_path": "lua/sentrygunweapon.lua"
+    }
+  ]
+}
